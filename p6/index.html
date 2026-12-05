@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onepage | Sidebar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-- INPUT RADIO, PARA MANEJAR LOS ESTADOS DE NAVEGACIÓN -->
+
+    <input type="radio" name="navegacion" id="tab-inicio" class="tab-input" checked> <!-- El checked es para que inicialmente ese este seleccionado -->
+    <input type="radio" name="navegacion" id="tab-nosotros" class="tab-input">
+    <input type="radio" name="navegacion" id="tab-servicios" class="tab-input">
+    <input type="radio" name="navegacion" id="tab-productos" class="tab-input">
+    <input type="radio" name="navegacion" id="tab-contacto" class="tab-input" >
+
+    <header>
+        <div class="logo-area">
+            <img src="https://i.pinimg.com/originals/5e/a3/00/5ea3006e4e42e9295ecc3aef6a99a3ac.png?nii=t" alt="logo">
+            <h1>Dashboard Web</h1>
+        </div>
+        <div class="header-info">
+            <span>Panel de control</span>
+        </div>
+    </header>
+
+    <!-- Contenedor principal -->
+
+    <div class="app-container">
+
+        <!-- NAVEGACIÓN LATERAL -->
+
+        <aside>
+            <h3>Menú principal</h3>
+            <label for="tab-inicio" class="tab-label">Inicio</label>
+            <label for="tab-nosotros" class="tab-label">Nosotros</label>
+            <label for="tab-servicios" class="tab-label">Servicios</label>
+            <label for="tab-productos" class="tab-label">Productos</label>
+            <label for="tab-contacto" class="tab-label">Contacto</label>
+        </aside>
+
+        <!-- Contenedor de información (Derecha) etiqueta MAIN -->
+        <main>
+            
+            <!-- Panel de inicio -->
+
+            <div class="content-panel" id="panel-inicio">
+
+                <div class="titulo-inicio">
+                    <h2>Bienvenido de nuevo</h2>
+                    <p>Este es el resumen de tu sitio y de lo más reciente</p>
+                </div>
+
+                <div class="resumen-inicio">
+
+                     <!-- Tarjeta vistas -->
+
+                    <div class="inicio">
+
+                        <img src="https://png.pngtree.com/png-clipart/20190916/original/pngtree-cartoon-contact-icon-download-png-image_4591406.jpg" alt="contacto">
+                        <div class="tarjetas-inicio">
+                            <h3>120</h3>
+                            <p>Visitas hoy</p>
+                        </div>
+
+                    </div>
+                    
+                    <!-- Tarjeta mensajes -->
+
+                    <div class="inicio">
+
+                        <div class="tarjetas-inicio">
+                            <img src="https://cdn-icons-png.flaticon.com/512/865/865805.png" alt="mensaje">                        
+                            <h3>14</h3>
+                            <p>Mensajes</p>
+                        </div>
+
+                    </div>
+
+                    <!-- Tarjeta proyectos -->
+
+                    <div class="inicio">
+
+                        <div class="tarjetas-inicio">
+                            <img src="https://cdn-icons-png.flaticon.com/512/686/686104.png" alt="Proyecto">
+                            <h3>6</h3>
+                            <p>proyectos</p>
+                        </div>
+        
+                    </div>
+
+                </div>
+
+                <div class="titulo-actividad-reciente">
+                    <h2>Actividad reciente</h2>
+                </div>
+
+                <!-- <div class="contenedor-actividad"> -->
+
+                    <!--  -->
+
+                    <div class="contenedor-reciente">
+
+                        <div class="actualizado">
+                            <p>Nuevo mensaje de contacto</p>
+                        </div>
+
+                        <div class="actualizado-lateral">
+                            <p>Hoy</p>
+                        </div>
+
+                    </div>
+
+                    <!--  -->
+
+                    <div class="contenedor-reciente">
+
+                        <div class="actualizado">
+                            <p>Proyecto actualizado</p>
+                        </div>
+
+                        <div class="actualizado-lateral">
+                            <p>Ayer</p>
+                        </div>
+                        
+                    </div>
+
+                    <!--  -->
+
+                    <div class="contenedor-reciente">
+
+                        <div class="actualizado">
+                            <p>Servicio agregado</p>
+                        </div>
+
+                        <div class="actualizado-lateral">
+                            <p>Hace 3 días</p>
+                        </div>
+
+                    </div>
+
+                <!-- </div> -->
+
+            </div>
+
+            <!-- Panel de Nosotros -->
+
+            <div class="content-panel" id="panel-nosotros">
+
+                <div class="titulo-nosotros">
+                    <h2>Sobre Nosotros</h2>
+                    <p>Somos un equipo enfocado en ofrecer soluciones eficientes y limpias a través del desarrollo web nativo</p>
+                </div>
+
+                <div class="tarjetas-nosotros">
+
+                    <div class="mision">
+                        <h3>Nuestra mision</h3>
+                        <p>Desarrolar interfaces accesibles y de alta calidad técnica aplicando buenas prácticas</p>
+                    </div>
+                    <div class="vision">
+                        <h3>Nuestra visión</h3>
+                        <p>Consolidarnos como referentes en la creación de estructuras web rápidas y ligeras</p>
+                    </div>
+
+                </div>
+                
+                <h2>Nuestro Equipo de Trabajo</h2>
+
+                <div class="equipo">
+
+                    <div class="persona-1">
+
+                        <div class="foto-perfil">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb0aXHfkNTjYOeGqA6OBCPWkCUy3I27ptxLsQLem5BBCmT6_v5JGbkPISg&s=10" alt="persona1">
+                        </div>
+
+                        <div class="nombre-persona">
+                            <h3>Carlos Pérez</h3>
+                            <p>Líder Técnico</p>
+                        </div>
+
+                    </div>
+
+                    <div class="persona-2">
+
+                        <div class="foto-perfil">
+                            <img src="https://media.istockphoto.com/id/1386479313/es/foto/feliz-mujer-de-negocios-afroamericana-millennial-posando-aislada-en-blanco.jpg?s=612x612&w=0&k=20&c=JP0NBxlxG2-bdpTRPlTXBbX13zkNj0mR5g1KoOdbtO4=" alt="persona2">
+                        </div>
+
+                        <div class="nombre-persona">
+                            <h3>Carmen Ruiz</h3>
+                            <p>Administrador</p>
+                        </div>
+
+                    </div>
+
+                    <div class="persona-3">
+
+                        <div class="foto-perfil">
+                            <img src="https://www.shutterstock.com/image-photo/head-shot-home-portrait-young-260nw-2695287745.jpg" alt="persona3">
+                        </div>
+
+                        <div class="nombre-persona">
+                            <h3>Daniel Villa</h3>
+                            <p>Marketing Digital</p>
+                        </div>
+
+                    </div>
+
+                    <div class="persona-4">
+
+                        <div class="foto-perfil">
+                            <img src="https://img.magnific.com/foto-gratis/joven-hombre-barbudo-camisa-rayas_273609-5677.jpg?semt=ais_hybrid&w=740&q=80" alt="persona3">
+                        </div>
+
+                        <div class="nombre-persona">
+                            <h3>Juan Gonzalo</h3>
+                            <p>Desarrollador Web</p>
+                        </div>
+
+                    </div>
+                    
+                </div>
+
+            </div>
+
+            <!-- Panel de Servicios -->
+
+            <div class="content-panel" id="panel-servicios">
+                <h2>Nuestros Servicios</h2>
+                <p>Soluciones pensadas para cada etapa de tu desarrollo</p>
+
+                <div class="tarjetas-sobre-servicios">
+                    
+                    <div class="tarjetas-servicios">
+                        <img src="https://w7.pngwing.com/pngs/14/659/png-transparent-less-than-sign-symbol-greater-than-sign-computer-icons-plus-and-minus-signs-symbol-miscellaneous-angle-hand.png" alt="Desarrollo web">
+                        <h2>Desarrollo Web</h2>
+                        <p>Sitios rápidos y limpios con HTML, CSS y JavaScript</p>
+                    </div>
+
+                    <div class="tarjetas-servicios">
+                        <img src="https://cdn-icons-png.flaticon.com/512/67/67745.png" alt="diseño de interfaces">
+                        <h2>Diseño de interfaces</h2>
+                        <p>Pantallas claras, coherentes y fáciles de usar</p>
+                    </div>
+
+                    <div class="tarjetas-servicios">
+                        <img src="https://cdn-icons-png.flaticon.com/512/0/191.png" alt="diseños adaptable">
+                        <h2>Diseño adaptable</h2>
+                        <p>Se ve bien en celular, tablet y celular</p>
+                    </div>
+
+                    <div class="tarjetas-servicios">
+                        <img src="https://png.pngtree.com/png-clipart/20190517/original/pngtree-vector-wrench-icon-png-image_3989670.jpg" alt="Mantenimiento">
+                        <h2>Mantenimiento</h2>
+                        <p>Actualizaciones y ajustes cuando los necesites</p>
+                    </div>
+
+                </div>
+                
+            </div>
+
+            <!-- Panel de Productos -->
+
+            <div class="content-panel" id="panel-productos">
+                <h2>Productos</h2>
+                <p>Algunos de los proyectos en los que hemos trabajado</p>
+
+                <div class="contenedor-productos">
+
+                    <div class="tarjeta-productos">
+                        <div class="imagen-producto">
+                            <img src="https://cdn-icons-png.flaticon.com/512/42/42446.png" alt="App de reservas">
+                        </div>
+                        <h2>App de reservas</h2>
+                        <p>Agenda para una barberia</p>
+                        <span>Webb App</span>
+                    </div>
+
+                    <div class="tarjeta-productos">
+                        <div class="imagen-producto">
+                            <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="sitio cabañas">
+                        </div>
+                        <h2>Sitio de cabañas</h2>
+                        <p>Reserva con buscador</p>
+                        <span>Landing</span>
+                    </div>
+
+                    <div class="tarjeta-productos">
+                        <div class="imagen-producto">
+                            <img src="https://cdn-icons-png.flaticon.com/512/4922/4922073.png" alt="blog personal">
+                        </div>
+                        <h2>Blog personal</h2>
+                        <p>Artículos y barra lateral</p>
+                        <span>Blog</span>
+                    </div>
+                    
+                </div>
+            </div>
+
+            <!-- Panel de Contacto -->
+
+            <div class="content-panel" id="panel-contacto">
+
+                <h2>Contactanos</h2>
+                <p>Escríbenos y te respondemos lo antes posible</p>
+
+                <div class="contenedor-contacto">
+
+                    <div class="formulario-contacto">
+
+                        <form>
+
+                            <label for="nombre">Nombre</label>
+                            <input type="text" placeholder="Ingresa tú nombre">
+
+                            <label for="correo">Correo</label>
+                            <input type="text" placeholder="Ingresa un correo">
+
+                            <label for="mensaje">Mensaje</label>
+                            <textarea name="mensaje" id="mensaje" rows="5"></textarea>
+
+                            <button type="submit">Enviar mensaje</button>
+
+                        </form>
+
+                        <div class="barra-contacto">
+
+                            <div class="contacto">
+                                
+                                <h3><img src="https://png.pngtree.com/png-vector/20190215/ourmid/pngtree-vector-location-icon-png-image_515550.jpg" alt="">Ubicación</h3>
+                                
+                                <div class="mapa">
+                                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126916.7411692729!2d-75.66361344761124!3d6.244197043328658!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4428dfb80fad05%3A0x42137cfcc7b53b56!2sMedell%C3%ADn%2C%20Medellin%2C%20Antioquia!5e0!3m2!1sen!2sco!4v1792883261903!5m2!1sen!2sco" width="425" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                                    <p>Medellín, Colombia</p>
+                                </div>
+                                
+                            </div>
+                            
+                            <div class="contacto">
+                                <h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqwLWQhK_YDxrJqzZgkjSggnf40QQLMM3jg7bfuxfMtK6NvKW1d_a_D0o4&s=10" alt="">Correo</h3>
+                                <p>hola@hola.com</p>
+                            </div>
+                            
+                            <div class="contacto">
+                                <h3><img src="https://png.pngtree.com/png-clipart/20191120/original/pngtree-phone-icon-png-image_5065646.jpg" alt="">Telefono</h3>
+                                <p>+57 300 032 302 23000</p>
+                            </div>
+                        
+                        </div>   
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

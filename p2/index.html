@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DV | Daniel Villa - Desarrollador Full-Stack</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#0B0F1A] text-slate-200 font-sans antialiased selection:bg-indigo-500 selection:text-white">
+
+  <!-- 1. NAVBAR -->
+  <header class="border-b border-slate-800/70">
+    <nav class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#" class="text-indigo-400 font-extrabold text-lg tracking-wider">
+        DV
+      </a>
+
+      <!-- Enlaces centrales -->
+      <ul class="hidden sm:flex items-center gap-8 text-xs font-medium text-slate-400">
+        <li><a href="#sobre-mi" class="hover:text-white transition-colors">Sobre mí</a></li>
+        <li><a href="#proyectos" class="hover:text-white transition-colors">Proyectos</a></li>
+        <li><a href="#habilidades" class="hover:text-white transition-colors">Habilidades</a></li>
+        <li><a href="#contacto" class="hover:text-white transition-colors">Contacto</a></li>
+      </ul>
+
+      <!-- Botón CV -->
+      <a
+        href="#"
+        class="inline-flex items-center gap-1.5 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold px-3.5 py-2 rounded-md shadow-sm transition-colors"
+      >
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V4" />
+        </svg>
+        <span>CV</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- 2. HERO SECTION -->
+  <section id="sobre-mi" class="max-w-5xl mx-auto px-6 py-14 md:py-16">
+    <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-10">
+
+      <!-- Columna izquierda: Presentación -->
+      <div class="max-w-lg text-center md:text-left">
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight tracking-tight">
+          Hola, soy <br />
+          <span class="text-indigo-400">Daniel Villa</span>
+        </h1>
+        <p class="mt-2 text-base font-semibold text-slate-300">
+          Desarrollador Full-Stack
+        </p>
+        <p class="mt-3 text-xs sm:text-sm text-slate-400 leading-relaxed">
+          Creo experiencias web modernas, rápidas y accesibles utilizando las mejores tecnologías del ecosistema.
+        </p>
+
+        <!-- Botones CTA -->
+        <div class="mt-6 flex flex-wrap items-center justify-center md:justify-start gap-3">
+          <a
+            href="#proyectos"
+            class="inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold px-5 py-2.5 rounded-md shadow-md shadow-indigo-600/20 transition-colors"
+          >
+            <span>Ver proyectos</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+
+          <a
+            href="#contacto"
+            class="inline-flex items-center gap-2 bg-[#131929] hover:bg-slate-800 border border-slate-700/80 text-slate-200 text-xs font-semibold px-5 py-2.5 rounded-md transition-colors"
+          >
+            <span>Contactar</span>
+            <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Columna derecha: Avatar circular con resplandor -->
+      <div class="relative shrink-0">
+        <!-- Halo difuminado -->
+        <div class="absolute -inset-2 rounded-full bg-indigo-500/30 blur-xl"></div>
+        <!-- Marco circular -->
+        <div class="relative w-48 h-48 sm:w-56 sm:h-56 rounded-full p-1 bg-gradient-to-tr from-indigo-500/60 via-purple-400/50 to-indigo-400/70 shadow-[0_0_35px_rgba(99,102,241,0.35)]">
+          <img
+            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80"
+            alt="Foto de perfil de Maria Rodriguez"
+            class="w-full h-full object-cover rounded-full bg-slate-900"
+          />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3. PROYECTOS DESTACADOS -->
+  <main id="proyectos" class="max-w-5xl mx-auto px-6 pb-16">
+    <!-- Título de sección -->
+    <div class="flex items-center gap-2 mb-5">
+      <svg class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z" />
+      </svg>
+      <h2 class="text-sm font-bold text-white tracking-wide">Proyectos destacados</h2>
+    </div>
+
+    <!-- Grid de 3 tarjetas -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+
+      <!-- CARD 1: TaskFlow -->
+      <article class="bg-[#111726] border border-slate-800/90 rounded-lg overflow-hidden hover:border-indigo-500/50 transition-colors flex flex-col">
+        <!-- Preview UI simulado -->
+        <div class="h-36 bg-[#171E31] p-3 flex flex-col justify-between border-b border-slate-800/80 select-none">
+          <!-- Barra superior morada -->
+          <div class="bg-gradient-to-r from-indigo-600 to-purple-600 rounded px-2.5 py-1.5 flex items-center justify-between">
+            <span class="text-[10px] font-bold text-white tracking-wide">MIS TAREAS</span>
+            <span class="w-3.5 h-3.5 rounded-full bg-white/20"></span>
+          </div>
+          <!-- Lista de tareas -->
+          <div class="bg-[#111625] rounded p-2 space-y-1.5 text-[9px] text-slate-300">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-1">
+              <span class="text-slate-400">Añadir tarea...</span>
+              <span class="bg-indigo-600 text-white px-1.5 py-0.5 rounded text-[8px]">+</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <span class="w-2.5 h-2.5 rounded-full border border-indigo-400"></span>
+              <span class="truncate">Diseñar interfaz responsive</span>
+            </div>
+            <div class="flex items-center gap-1.5 text-slate-500">
+              <span class="w-2.5 h-2.5 rounded-full bg-indigo-500/40"></span>
+              <span class="line-through truncate">Subir repositorio a GitHub</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contenido de la tarjeta -->
+        <div class="p-4 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-sm font-bold text-white">TaskFlow</h3>
+            <p class="mt-1.5 text-xs text-slate-400 leading-relaxed">
+              Aplicación para gestionar tareas diarias con almacenamiento local y modo oscuro.
+            </p>
+          </div>
+          <!-- Badges de tecnologías -->
+          <div class="mt-4 flex items-center gap-1.5 text-[10px] font-semibold">
+            <span class="px-2 py-0.5 rounded bg-orange-500/15 text-orange-400 border border-orange-500/20">HTML</span>
+            <span class="px-2 py-0.5 rounded bg-sky-500/15 text-sky-400 border border-sky-500/20">CSS</span>
+            <span class="px-2 py-0.5 rounded bg-yellow-500/15 text-yellow-400 border border-yellow-500/20">JS</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 2: Weather App -->
+      <article class="bg-[#111726] border border-slate-800/90 rounded-lg overflow-hidden hover:border-indigo-500/50 transition-colors flex flex-col">
+        <!-- Preview UI simulado -->
+        <div class="h-36 bg-gradient-to-br from-sky-700 via-blue-800 to-slate-900 p-3.5 flex flex-col justify-between border-b border-slate-800/80 select-none">
+          <div class="flex items-start justify-between">
+            <div>
+              <p class="text-xl font-extrabold text-white leading-none">24°C</p>
+              <p class="text-[10px] text-sky-200 mt-1">Soleado</p>
+            </div>
+            <!-- Sol brillante -->
+            <div class="w-8 h-8 rounded-full bg-amber-300 shadow-[0_0_18px_rgba(252,211,77,0.8)]"></div>
+          </div>
+          <!-- Pronóstico mini -->
+          <div class="grid grid-cols-5 gap-1 pt-2 border-t border-white/10 text-center text-[8px] text-sky-100">
+            <div><p>Lun</p><p class="font-bold mt-0.5">25°</p></div>
+            <div><p>Mar</p><p class="font-bold mt-0.5">23°</p></div>
+            <div><p>Mié</p><p class="font-bold mt-0.5">21°</p></div>
+            <div><p>Jue</p><p class="font-bold mt-0.5">22°</p></div>
+            <div><p>Vie</p><p class="font-bold mt-0.5">24°</p></div>
+          </div>
+        </div>
+
+        <!-- Contenido de la tarjeta -->
+        <div class="p-4 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-sm font-bold text-white">Weather App</h3>
+            <p class="mt-1.5 text-xs text-slate-400 leading-relaxed">
+              Aplicación del clima que consume una API para mostrar el pronóstico en tiempo real.
+            </p>
+          </div>
+          <!-- Badges de tecnologías -->
+          <div class="mt-4 flex items-center gap-1.5 text-[10px] font-semibold">
+            <span class="px-2 py-0.5 rounded bg-orange-500/15 text-orange-400 border border-orange-500/20">HTML</span>
+            <span class="px-2 py-0.5 rounded bg-sky-500/15 text-sky-400 border border-sky-500/20">CSS</span>
+            <span class="px-2 py-0.5 rounded bg-yellow-500/15 text-yellow-400 border border-yellow-500/20">JS</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 3: Focus Landing -->
+      <article class="bg-[#111726] border border-slate-800/90 rounded-lg overflow-hidden hover:border-indigo-500/50 transition-colors flex flex-col">
+        <!-- Preview UI simulado -->
+        <div class="h-36 bg-[#0E1320] p-3.5 flex items-center justify-between gap-2 border-b border-slate-800/80 select-none">
+          <div class="space-y-1.5 max-w-[55%]">
+            <span class="text-[8px] uppercase tracking-wider text-indigo-400 font-bold">Focus</span>
+            <p class="text-xs font-extrabold text-white leading-tight">
+              Eleva tu <span class="text-indigo-400">productividad</span>
+            </p>
+            <span class="inline-block bg-indigo-600 text-white text-[8px] px-2 py-0.5 rounded">Empezar</span>
+          </div>
+          <!-- Mini dashboard -->
+          <div class="w-24 h-20 bg-[#171F34] rounded border border-slate-700/60 p-2 flex flex-col justify-end gap-1">
+            <div class="flex items-end gap-1 h-10">
+              <div class="w-full bg-indigo-500/40 h-4 rounded-t"></div>
+              <div class="w-full bg-indigo-500/70 h-7 rounded-t"></div>
+              <div class="w-full bg-indigo-400 h-10 rounded-t"></div>
+              <div class="w-full bg-purple-500 h-6 rounded-t"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contenido de la tarjeta -->
+        <div class="p-4 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-sm font-bold text-white">Focus Landing</h3>
+            <p class="mt-1.5 text-xs text-slate-400 leading-relaxed">
+              Landing page moderna y responsive para una aplicación SaaS.
+            </p>
+          </div>
+          <!-- Badges de tecnologías -->
+          <div class="mt-4 flex items-center gap-1.5 text-[10px] font-semibold">
+            <span class="px-2 py-0.5 rounded bg-orange-500/15 text-orange-400 border border-orange-500/20">HTML</span>
+            <span class="px-2 py-0.5 rounded bg-sky-500/15 text-sky-400 border border-sky-500/20">CSS</span>
+            <span class="px-2 py-0.5 rounded bg-yellow-500/15 text-yellow-400 border border-yellow-500/20">JS</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</body>
+</html>

@@ -1,0 +1,415 @@
+/* RESET BÁSICO */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+/* BLOQUEAR EL SCROLL DE LA PÁGINA EN GENERAL */
+
+html, body{
+    height: 100%;
+    overflow: hidden;
+    background-color: #1a1a1d;
+    color: #000;
+}
+
+.tab-input{
+    display: none;
+}
+
+/* Panel horizontal principal de la página */
+header{
+    position: fixed; /* Por defaul es static, relative, absolute, fixed, cuando se pone un posicion fixed, se refiere a que es fija, no se va mover */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #000000;
+    color: #f5f0e1;
+    z-index: 100;
+    padding: 0 20px;
+    box-shadow: 0 2px 5px #d9bf86;
+}
+
+.logo-area{
+    float: left;
+    height: 100%;
+    display: inline-flex;
+    align-items: center; /* Alinea elementos */
+    gap: 15px; /* Genera espacio entre items o columnas, remplaza al marhgin, ya que genera espacios sin sumarlos */
+}
+
+.logo-area img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50px;
+    object-fit: cover; /* Funciona para que la imagen no se salga del contenedor */
+    border: 2px solid #d9bf86;
+}
+
+.logo-area h1{
+    font-size: 1.2rem; /* EM Y REM son medidas equivalentes: 1EM equivale a 16px. Estas medidas se utilizan para estas interfaces para que no se aumente el contenedor */
+    font-weight: 600;
+}
+
+.header-info{
+    float: right;
+    height: 100%;
+    line-height: 70px;
+    font-size: 0.9rem;
+    color: #f5f0e1;
+}
+
+/* Panel de Navegación */
+
+.app-container{
+    position: absolute;
+    top: 70px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+}
+aside{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 260px;
+    background-color: #101012;
+    border-right: 1px solid #000;
+    padding: 20px 0;
+    overflow-y: auto;
+}
+
+aside h3{
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px; /* ESPACIO ENTRE LAS LETRAS */
+    color: #d9bf86;
+    padding: 0px 20px 10px 20px;
+}
+.tab-label{
+    display: block;
+    padding: 12px 20px;
+    color: #9a9aa2;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    user-select: none; /* Para evitar que se seleccione el texto */
+    border-left: 4px solid transparent;
+    transition: all 0.2s ease; /* el tiemp oque toma en hacer el cambio con el hover */
+}
+.tab-label:hover{
+    background-color: #232327;
+    color: #d9bf86;
+    border-left: #d9bf86 solid 5px;
+}
+
+/* Derecha container */
+
+main{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 260px;
+    right: 0;
+    padding: 30px;
+    overflow-y: auto;
+}
+
+.content-panel{
+    display: none;
+    background-color: #232327;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px -1px rbga(0,0,0,0.05);
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+}
+.content-panel h2{
+    color:#f5f0e1;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+
+}
+.content-panel p{/* opcional para el diseño de ustedes */
+    color:#9a9aa2;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+.resumen-inicio{
+    display: inline-flex;
+    gap: 105px;
+    width: 100%;
+    margin-bottom: 25px;
+}
+.inicio{
+    border: 2px solid #d9bf86;
+    border-radius: 20px;
+    width: 25%;
+    padding: 15px;
+    display: inline-block;
+    background-color: #38383e;
+}
+.inicio h3{
+    color: #f5f0e1;
+}
+.inicio p{
+    color:#9a9aa2
+}
+
+.tarjetas-inicio h3{
+    padding-bottom: 6px;
+    padding-top: 6px;
+}
+.inicio img{
+    width: 25px;
+    height: 25px;
+}
+.contenedor-reciente{
+    border-bottom: 2px solid white;
+    margin-bottom: 20px;
+}
+.actualizado{
+    float: left;
+    width: 50%;
+}
+.actualizado p{
+    color: #9a9aa2;
+}
+.actualizado-lateral{
+    text-align: right;
+}
+
+/* Panel de Nosotros */
+
+.tarjetas-nosotros{
+    display: inline-flex;
+    gap: 10px;
+    margin-bottom: 40px;
+    border-bottom: 2px solid white;
+    padding-bottom: 40px;
+}
+.tarjetas-nosotros .mision{
+    border: 2px solid #d9bf86;
+    border-radius: 20px;
+    padding: 15px;
+    background-color: #38383e;
+    color: #f5f0e1;
+}
+
+.tarjetas-nosotros p{
+    color: #9a9aa2;
+}
+.tarjetas-nosotros .vision{
+    border: 2px solid #d9bf86;
+    border-radius: 20px;
+    padding: 15px;
+    background-color: #38383e;
+    color: #f5f0e1;
+}
+
+.equipo{
+    display: inline-flex;
+    gap: 125px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    color: #d9bf86;
+}
+.equipo p{
+    color: #9a9aa2;
+}
+.equipo img{
+    width: 150px;
+    height: 150px;
+    border-radius: 100px;
+}
+.equipo .persona-1{
+    padding: 10px;
+    border: 2px solid #d9bf86;
+    border-radius: 20px;
+    background-color: #38383e;
+}
+.equipo .persona-2{
+    padding: 10px;
+    border: 2px solid #d9bf86;
+    border-radius: 20px;
+    background-color: #38383e;
+}
+.equipo .persona-3{
+    padding: 10px;
+    border: 2px solid #d9bf86;
+    border-radius: 20px;
+    background-color: #38383e;
+}
+
+.equipo .persona-4{
+    padding: 10px;
+    border: 2px solid #d9bf86;
+    border-radius: 20px;
+    background-color: #38383e;
+}
+
+/* Panel de servicios */
+
+.tarjetas-servicios{
+    background-color: #38383e;
+    border: 2px solid #d9bf86;
+    border-radius: 20px;
+    display: inline-block;
+    width: 48%;
+    height: 210px;
+    margin: 0px 20px 20px 0px;
+    padding: 50px 25px 25px 25px;
+}
+.tarjetas-servicios h2{
+    color:#f5f0e1;
+}
+.tarjetas-servicios p{
+    color:#9a9aa2;
+}
+.tarjetas-servicios img{
+    width: 40px;
+    height: 40px;
+    margin-bottom: 10px;
+
+}
+
+/* Panel de productos */
+
+.tarjeta-productos{
+    border: 2px solid #d9bf86;
+    border-radius: 20px;
+    display: inline-block;
+    width: 30%;
+    height: 410px;
+    margin-right: 35px;
+    padding: 15px;
+}
+.tarjeta-productos .imagen-producto{
+    background-color: #9a9aa2;
+    border: 2px solid #000;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 10px;
+    padding-top: 80px;
+    height: 250px;
+
+}
+.imagen-producto img{
+    width: 100px;
+    height: 100px;
+}
+.tarjeta-productos span{
+    padding: 10px;
+    border: 2px solid #d9bf86;
+    border-radius: 10px;
+    background-color: #38383e;
+    color: #d9bf86;
+}
+
+/* Panel de Contacto */
+
+.contenedor-contacto{
+    overflow: hidden;
+}
+.formulario-contacto form{
+    border: 2px solid #d9bf86;
+    border-radius: 20px;
+    float: left;
+    width: 48%;
+    padding: 20px;
+    background-color:  #38383e;
+}
+.barra-contacto{
+    border: 2px solid #000;
+    border-radius: 20px;
+    float: right;
+    width: 42%;
+    background-color:  #38383e;
+}
+label{
+    font-weight: bold;
+    font-size: 20px;
+    display: block;
+    padding: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #f5f0e1;
+}
+.formulario-contacto input, textarea{
+    border-radius: 20px;
+    width: 40%;
+    padding: 15px;
+    background-color: #232327;
+}
+.formulario-contacto input:hover, textarea:hover{
+    background-color: #101012;
+
+}
+.formulario-contacto button{
+    margin-top: 15px;
+    padding: 10px;
+    display: block;
+    border-radius: 20px;
+    background-color: #232327;
+    color: #f5f0e1;
+}
+.formulario-contacto button:hover{
+    background-color: #dbdbdb;
+    color: black;
+    cursor: pointer;
+}
+
+.barra-contacto{
+    display: block;
+    border: 2px solid #d9bf86;
+}
+.barra-contacto h3{
+    margin-bottom: 5px;
+}
+.barra-contacto img{
+    height: 30px;
+    width: 30px;
+    margin-right: 15px;
+}
+.mapa iframe{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 20px;
+}
+.barra-contacto .contacto{
+    margin: 20px;
+    color: #f5f0e1;
+}
+/* SELECTORES DE ESTADO (CAMBIO DE VISTAS)*/
+
+/* Estilo para el boton en el menu lateral */
+
+#tab-inicio:checked ~ .app-container aside label[for="tab-inicio"],
+#tab-nosotros:checked ~ .app-container aside label[for="tab-nosotros"],
+#tab-servicios:checked ~ .app-container aside label[for="tab-servicios"],
+#tab-productos:checked ~ .app-container aside label[for="tab-productos"],
+#tab-contacto:checked ~ .app-container aside label[for="tab-contacto"]
+{
+    background-color: #232327;
+    color: #d9bf86;
+    border-left-color: #d9bf86;
+}
+
+#tab-inicio:checked ~ .app-container main #panel-inicio,
+#tab-nosotros:checked ~ .app-container main #panel-nosotros,
+#tab-servicios:checked ~ .app-container main #panel-servicios,
+#tab-productos:checked ~ .app-container main #panel-productos,
+#tab-contacto:checked ~ .app-container main #panel-contacto
+{
+    display: block;
+}
+
+

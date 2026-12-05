@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Villa | Desarrollador Full-Stack</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+            --color-cobaltBase: #080C17;
+            --color-cobaltCard: #0F1626;
+            --color-cobaltInner: #151E32;
+            --color-cobaltAccent: #2563EB;
+            --color-cobaltLight: #60A5FA;
+        }
+    </style>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-cobaltBase text-slate-300 font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- 1. NAVBAR -->
+    <header class="sticky top-0 z-50 bg-cobaltBase/90 backdrop-blur-md border-b border-slate-800/60">
+
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+
+            <a href="./index.html" class="text-lg font-bold text-cobaltLight hover:text-white transition-colors">DV</a>
+
+            <nav class="hidden md:flex items-center space-x-8 text-xs font-medium">
+
+                <a href="./index.html" class="text-cobaltLight font-semibold">Inicio</a>
+                <a href="./proyectos.html" class="hover:text-white transition-colors">Proyectos</a>
+                <a href="./contacto.html" class="hover:text-white transition-colors">Contacto</a>
+                <a href="./assets/CV-Daniel-Villa.pdf" download="CV-Daniel-Villa.pdf"
+                    class="bg-cobaltInner hover:bg-cobaltAccent border border-slate-700/80 hover:border-cobaltAccent text-white px-3.5 py-1.5 rounded-lg inline-flex items-center gap-1.5 transition-all">
+                    <i data-lucide="download" class="w-3.5 h-3.5 text-cobaltLight"></i> CV
+                </a>
+
+            </nav>
+
+            <button id="menu-btn" class="md:hidden text-slate-300 hover:text-white" aria-label="Abrir menú">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+
+        </div>
+
+        <!-- Menú desplegable para celular -->
+
+        <div id="mobile-menu" class="hidden md:hidden bg-cobaltCard border-b border-slate-800 px-6 py-4 space-y-3 text-sm">
+
+            <a href="./index.html" class="block text-cobaltLight font-semibold">Inicio</a>
+            
+            <a href="./proyectos.html" class="block hover:text-white">Proyectos</a>
+            
+            <a href="./contacto.html" class="block hover:text-white">Contacto</a>
+            
+            <a href="./assets/CV-Daniel-Villa.pdf" download="CV-Daniel-Villa.pdf"
+                class="inline-flex items-center gap-2 text-cobaltLight font-medium pt-1">
+                <i data-lucide="download" class="w-4 h-4"></i> Descargar CV
+            
+            </a>
+        </div>
+
+    </header>
+
+    <main class="flex-grow">
+        
+        <!-- 2. HERO -->
+        
+        <section id="inicio" class="max-w-6xl mx-auto px-6 py-16 md:py-24">
+        
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+                <div class="lg:col-span-7 space-y-5 order-2 lg:order-1 text-center lg:text-left">
+        
+                    <h1 class="text-4xl md:text-5xl lg:text-[3.4rem] font-extrabold text-white tracking-tight leading-tight">
+                        Daniel Villa
+                    </h1>
+        
+                    <p class="text-xl md:text-2xl font-semibold text-cobaltLight">
+                        Desarrollador Full-Stack
+                    </p>
+        
+                    <p class="text-slate-400 text-sm md:text-base max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                    Desarrollo aplicaciones e interfaces web responsivas con JavaScript, HTML5 y Tailwind CSS, priorizando una arquitectura modular limpia, código mantenible y buenas prácticas de validación y seguridad.
+                    </p>
+        
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-3">
+        
+                        <a href="./proyectos.html" class="inline-flex items-center gap-2 bg-cobaltAccent hover:bg-blue-500 text-white text-sm font-medium px-5 py-2.5 rounded-lg shadow-[0_0_25px_rgba(37,99,235,0.35)] transition-all">
+                            Ver proyectos <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+        
+                        <a href="https://github.com/DanielVilla-dev" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-cobaltCard hover:bg-cobaltInner text-slate-200 text-sm font-medium border border-slate-700/80 hover:border-slate-600 px-5 py-2.5 rounded-lg transition-all">
+                            Ir a GitHub
+                        </a>
+        
+                    </div>
+        
+                </div>
+
+                <div class="lg:col-span-5 flex justify-center lg:justify-end order-1 lg:order-2">
+        
+                    <div class="relative">
+        
+                        <div class="absolute -inset-2 rounded-full bg-blue-500/20 blur-2xl"></div>
+        
+                        <div class="relative w-60 h-60 md:w-72 md:h-72 rounded-full p-1 bg-gradient-to-b from-slate-600/60 via-blue-500/40 to-slate-800/40 shadow-[0_0_50px_rgba(37,99,235,0.22)]">
+                            <img src="images/foto-perfil.jpg" alt="Daniel Villa" class="w-full h-full object-cover rounded-full bg-cobaltCard ">
+        
+                        </div>
+        
+                    </div>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+
+        <!-- 3. SOBRE MÍ -->
+        <section id="sobre-mi" class="border-t border-slate-800/60 py-16 md:py-24">
+        
+            <div class="max-w-6xl mx-auto px-6">
+        
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    
+                    <!-- Columna izquierda -->
+        
+                    <div class="lg:col-span-6 space-y-6">
+        
+                        <h2 class="text-2xl md:text-3xl font-bold text-white flex items-center gap-2.5">
+                            Sobre mí <i data-lucide="user" class="w-6 h-6 text-cobaltLight"></i>
+                        </h2>
+        
+                        <p class="text-slate-400 text-sm md:text-base leading-relaxed">
+                        Enfocado en el desarrollo de soluciones web estructuradas y escalables, separando la interfaz, la lógica de negocio y la gestión de datos bajo estándares de código limpio y seguridad desde el diseño.
+                        </p>
+        
+                        <div>
+                            <a href="https://github.com/DanielVilla-dev" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-cobaltCard hover:bg-cobaltInner text-slate-200 text-xs font-medium border border-slate-700/80 px-4 py-2 rounded-lg transition-colors">
+                                Ver GitHub <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-cobaltLight"></i>
+                            </a>
+                        </div>
+
+                        <!-- 3 indicadores -->
+                        <div class="grid grid-cols-3 divide-x divide-slate-800 pt-4 border-t border-slate-800/50">
+        
+                            <div class="pr-4">
+                                <p class="text-lg md:text-xl font-bold text-white">Full-Stack</p>
+                                <p class="text-xs text-slate-400 mt-0.5">Arquitectura web</p>
+                            </div>
+        
+                            <div class="px-4">
+                                <p class="text-lg md:text-xl font-bold text-white">AppSec</p>
+                                <p class="text-xs text-slate-400 mt-0.5">Seguridad aplicada</p>
+                            </div>
+        
+                            <div class="pl-4">
+                                <p class="text-lg md:text-xl font-bold text-white">6 Proyectos</p>
+                                <p class="text-xs text-slate-400 mt-0.5">En portafolio</p>
+        
+                            </div>
+        
+                        </div>
+                    </div>
+
+                    <!-- Columna derecha -->
+                    <div class="lg:col-span-6 space-y-4">
+        
+                        <div class="bg-cobaltCard border border-slate-800/90 hover:border-slate-700 p-5 rounded-xl flex items-start gap-4 transition-colors">
+        
+                            <div class="p-2.5 bg-cobaltInner border border-slate-700/70 rounded-lg text-cobaltLight shrink-0">
+                                <i data-lucide="layers" class="w-5 h-5"></i>
+                            </div>
+        
+                            <div>
+                                <h3 class="text-base font-bold text-white">Desarrollo Full-Stack</h3>
+                                <p class="text-xs md:text-sm text-slate-400 mt-1 leading-relaxed">
+                                    Maquetación responsiva y desarrollo frontend moderno con HTML5, Tailwind CSS y JavaScript, orientado al rendimiento y la claridad visual.
+                                </p>
+                            </div>
+        
+                        </div>
+
+                        <div class="bg-cobaltCard border border-slate-800/90 hover:border-slate-700 p-5 rounded-xl flex items-start gap-4 transition-colors">
+        
+                            <div class="p-2.5 bg-cobaltInner border border-slate-700/70 rounded-lg text-cobaltLight shrink-0">
+                                <i data-lucide="shield-check" class="w-5 h-5"></i>
+                            </div>
+        
+                            <div>
+                                <h3 class="text-base font-bold text-white">Ciberseguridad Aplicada</h3>
+                                <p class="text-xs md:text-sm text-slate-400 mt-1 leading-relaxed">
+                                    Implementación de controles de validación en cliente, mitigación de vulnerabilidades como XSS e inyección SQL y manejo seguro de datos.
+                                </p>
+                            </div>
+        
+                        </div>
+        
+                    </div>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+
+        <!--PROYECTOS DESTACADOS -->
+        <section id="destacados" class="border-t border-slate-800/60 py-16 md:py-24">
+        
+            <div class="max-w-6xl mx-auto px-6">
+        
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-10">
+                    <h2 class="text-2xl md:text-3xl font-bold text-white flex items-center gap-3">
+                        <i data-lucide="folder-kanban" class="w-7 h-7 text-cobaltLight"></i> Proyectos Destacados
+                    </h2>
+                    <a href="./proyectos.html" class="inline-flex items-center gap-1.5 text-xs font-medium text-cobaltLight hover:text-white transition-colors">
+                        Ver todos los proyectos <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!--tarjetas -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                    <!-- Mejor Proyecto 1 -->
+                    <a href="./p1/index.html" target="_blank" rel="noopener noreferrer" class="group bg-cobaltCard border border-slate-800/90 hover:border-blue-500/40 rounded-xl p-5 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1">
+                    
+                        <div class="grid grid-cols-12 gap-3 items-start">
+                    
+                            <div class="col-span-7 space-y-1.5">
+                                <h3 class="text-base font-bold text-white group-hover:text-cobaltLight transition-colors">Naiko - Barber Shop</h3>
+                                <p class="text-xs text-slate-400 leading-relaxed">
+                                    Sitio web comercial para barbería con catálogo de servicios, estructura de tarifas y sección de reservas.
+                                </p>
+                            </div>
+                    
+                            <div class="col-span-5 h-24 rounded-lg overflow-hidden border border-slate-800 bg-cobaltInner">
+                                <img src="images/barberia.png" alt="Vista previa Proyecto 1" class="w-full h-full object-cover">
+                            </div>
+                    
+                        </div>
+                    
+                        <div class="flex items-center justify-between pt-4 mt-4 border-t border-slate-800/70">
+                    
+                            <div class="flex flex-wrap gap-1.5 text-[10px] font-medium text-slate-300">
+                                <span class="px-2 py-0.5 rounded bg-cobaltInner border border-slate-700/70">HTML</span>
+                                <span class="px-2 py-0.5 rounded bg-cobaltInner border border-slate-700/70">CSS</span>
+                            </div>
+                    
+                            <span class="text-xs font-medium text-cobaltLight group-hover:text-white inline-flex items-center gap-1 transition-colors">
+                                Abrir <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                    
+                            </span>
+                    
+                        </div>
+                    
+                    </a>
+
+                    <!-- Mejor Proyecto 2 -->
+                    <a href="./p2/index.html" target="_blank" rel="noopener noreferrer" class="group bg-cobaltCard border border-slate-800/90 hover:border-blue-500/40 rounded-xl p-5 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1">
+                    
+                        <div class="grid grid-cols-12 gap-3 items-start">
+                    
+                            <div class="col-span-7 space-y-1.5">
+                                <h3 class="text-base font-bold text-white group-hover:text-cobaltLight transition-colors">Portafolio</h3>
+                                <p class="text-xs text-slate-400 leading-relaxed">
+                                    Sitio web personal multipágina desarrollado con Tailwind CSS para presentar proyectos, perfil técnico y canales de contacto.
+                                </p>
+                            </div>
+                    
+                            <div class="col-span-5 h-24 rounded-lg overflow-hidden border border-slate-800 bg-cobaltInner">
+                                <img src="images/portafolio.png" alt="Vista previa Proyecto 2" class="w-full h-full object-cover">
+                    
+                            </div>
+                    
+                        </div>
+                    
+                        <div class="flex items-center justify-between pt-4 mt-4 border-t border-slate-800/70">
+                    
+                            <div class="flex flex-wrap gap-1.5 text-[10px] font-medium text-slate-300">
+                                <span class="px-2 py-0.5 rounded bg-cobaltInner border border-slate-700/70">HTML</span>
+                                <span class="px-2 py-0.5 rounded bg-cobaltInner border border-slate-700/70">TAILWIND</span>
+                            </div>
+                    
+                            <span class="text-xs font-medium text-cobaltLight group-hover:text-white inline-flex items-center gap-1 transition-colors">
+                                Abrir <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                            </span>
+                    
+                        </div>
+                    </a>
+
+                    <!-- Mejor Proyecto 3 -->
+                    <a href="./p3/index.html" target="_blank" rel="noopener noreferrer" class="group bg-cobaltCard border border-slate-800/90 hover:border-blue-500/40 rounded-xl p-5 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1">
+                    
+                        <div class="grid grid-cols-12 gap-3 items-start">
+                    
+                            <div class="col-span-7 space-y-1.5">
+                                <h3 class="text-base font-bold text-white group-hover:text-cobaltLight transition-colors">SyncroLab</h3>
+                                <p class="text-xs text-slate-400 leading-relaxed">
+                                   Landing page corporativa sobre automatización de procesos operativos, maquetada con el sistema de grillas de Bootstrap.
+                                </p>
+                            </div>
+                    
+                            <div class="col-span-5 h-24 rounded-lg overflow-hidden border border-slate-800 bg-cobaltInner">
+                                <img src="images/one-page.png" alt="Vista previa Proyecto 3" class="w-full h-full object-cover">
+                            </div>
+                    
+                        </div>
+                    
+                        <div class="flex items-center justify-between pt-4 mt-4 border-t border-slate-800/70">
+                    
+                            <div class="flex flex-wrap gap-1.5 text-[10px] font-medium text-slate-300">
+                                <span class="px-2 py-0.5 rounded bg-cobaltInner border border-slate-700/70">HTML</span>
+                                <span class="px-2 py-0.5 rounded bg-cobaltInner border border-slate-700/70">BOOTSTRAP</span>
+
+                            </div>
+                    
+                            <span class="text-xs font-medium text-cobaltLight group-hover:text-white inline-flex items-center gap-1 transition-colors">
+                                Abrir <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                            </span>
+                    
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+            
+        
+        </section>
+    
+    </main>
+
+        <!-- FOOTER -->
+    <footer class="border-t border-slate-800/60 bg-cobaltBase/50 py-8">
+        
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-5">
+            
+            <!-- Marca, copyright y ubicación -->
+            <div class="flex flex-wrap items-center justify-center md:justify-start gap-2.5 text-xs text-slate-400">
+        
+                <a href="./index.html" class="text-sm font-bold text-cobaltLight hover:text-white transition-colors">DV</a>
+                <span class="text-slate-700">|</span>
+                <span>© 2026 Daniel Villa</span>
+                <span class="text-slate-700">·</span>
+                <span class="inline-flex items-center gap-1 text-slate-500">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cobaltLight"></i> Medellín, Colombia
+                </span>
+        
+            </div>
+
+            <!-- Enlaces rápidos -->
+            <nav class="flex items-center gap-6 text-xs text-slate-400">
+                <a href="./index.html" class="hover:text-white transition-colors">Inicio</a>
+                <a href="./proyectos.html" class="hover:text-white transition-colors">Proyectos</a>
+                <a href="./contacto.html" class="hover:text-white transition-colors">Contacto</a>
+            </nav>
+
+            <!-- Redes y botón volver arriba -->
+            <div class="flex items-center gap-4 text-slate-400">
+        
+                <!-- GitHub -->
+                <a href="https://github.com/DanielVilla-dev" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="hover:text-cobaltLight transition-colors">
+
+                    <!-- LOGO DE GITHUB -->
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                    </svg>
+                
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/daniel-villa-74bb75323/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="hover:text-cobaltLight transition-colors">
+                    
+                    <!-- LOGO LINKEDIN -->
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                    </svg>
+                
+                </a>
+
+                <!-- Correo -->
+                <a href="mailto:daniel.3339@gmail.com" aria-label="Correo" class="hover:text-cobaltLight transition-colors">
+                    <i data-lucide="mail" class="w-4 h-4"></i>
+                </a>
+
+                <span class="text-slate-800">|</span>
+
+                <!-- Volver arriba -->
+                <a href="#" aria-label="Volver arriba" title="Volver arriba" class="p-1.5 rounded-lg bg-cobaltCard border border-slate-800 hover:border-cobaltLight/50 text-slate-400 hover:text-white transition-all">
+                    <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+                </a>
+            </div>
+
+        </div>
+    </footer>
+    <script>
+        lucide.createIcons();
+
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
